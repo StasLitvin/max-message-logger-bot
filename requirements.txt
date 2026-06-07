@@ -1,0 +1,8 @@
+maxapi
+sqlalchemy[asyncio]
+asyncpg
+aiohttp
+fastapi
+uvicorn
+pandas
+python-dotenv
